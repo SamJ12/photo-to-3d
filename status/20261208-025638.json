@@ -1,11 +1,11 @@
 {
  "id": "20261208-025638",
  "created": 1796695012.139337,
- "status": "waiting",
+ "status": "running",
  "files": [],
- "note": "Free daily GPU limit used up. It tries again by itself every few hours.",
+ "note": "",
  "stage": "3d",
- "stage_started": 1796695364.3169503,
- "updated": 1796695367.7054582,
+ "stage_started": 1796716072.8611395,
+ "updated": 1796716072.8611798,
  "resume_at": 1796704367.7053258
 }
