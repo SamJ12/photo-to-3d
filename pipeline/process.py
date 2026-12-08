@@ -95,6 +95,11 @@ def with_retries(jid, label, fn):
                 time.sleep(wait)
                 write_status(jid, status="running", resume_at=None, stage_started=time.time(), note="")
                 continue
+            if "ZeroGPU" in msg and ("quota" in msg or "limit" in msg):
+                # daily limit hit but no reset time given: let the next scheduled run (every 3h) retry
+                write_status(jid, status="waiting", resume_at=time.time() + 2.5 * 3600,
+                             note="Free daily GPU limit used up. It tries again by itself every few hours.")
+                raise LaterRun()
             if "larger than the maximum allowed" in msg:
                 raise
             errors += 1
