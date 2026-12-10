@@ -2,12 +2,15 @@
  "id": "20261208-084733",
  "created": 1796779396.3007286,
  "files": [
-  "model.glb"
+  "rigged.glb",
+  "model.glb",
+  "rigged.fbx"
  ],
  "note": "",
- "status": "running",
- "stage": "rig",
+ "status": "done",
+ "stage": null,
  "stage_started": 1796888667.3067272,
- "updated": 1796888667.3068154,
- "resume_at": 1796865794.0594103
+ "updated": 1796888690.185796,
+ "resume_at": 1796865794.0594103,
+ "finished": 1796888690.1857038
 }
