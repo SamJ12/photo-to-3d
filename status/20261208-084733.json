@@ -1,11 +1,13 @@
 {
  "id": "20261208-084733",
  "created": 1796779396.3007286,
- "files": [],
+ "files": [
+  "model.glb"
+ ],
  "note": "",
  "status": "running",
- "stage": "3d",
- "stage_started": 1796888542.4573963,
- "updated": 1796888542.4574385,
+ "stage": "rig",
+ "stage_started": 1796888667.3067272,
+ "updated": 1796888667.3068154,
  "resume_at": 1796865794.0594103
 }
